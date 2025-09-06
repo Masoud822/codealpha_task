@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+html{
+    box-sizing: border-box;
+    height: 100%;
+}
+*::before,
+*::after{
+    box-sizing: inherit;
+    margin: 0;
+    padding: 0;
+}
+body {
+    align-items: center;
+    background:  url(background.jpg);
+    background-size: contain;
+    display :flex;
+    font-family: Arial, Helvetica, sans-serif;
+    font-display: swap;
+    height: inherit ;
+    justify-content: center;
+}
+.calcbody{
+    border-radius: 8px;
+    box-shadow:0 20px 30px rgba(35,35,35,0) ;
+    color: black;
+    backdrop-filter:blur(4px) ;
+    -webkit-backdrop-filter: blur(4px);
+        background: rgba(196, 97, 213, 0.272);
+        border: 1px solid rgb(0, 0, 0);
+    box-shadow:0 20px 30px rgba(35,35,35,0) ;
+        flex-basis: 400px ;
+        height: 540px;
+        padding: 20px;
+}   
+.display {
+backdrop-filter: blur (5.5px) ;
+-webkit-backdrop-filter: blur(5.5px);
+background-color: rgba(200, 232, 85, 0.902);
+border: 1px solid rgba(255, 255, 255, 0.01);
+border-radius: 16px;
+font-size: 40px;
+height: 75px;
+padding : 8px;
+margin: 5px;
+}
+.calcbuttons-row{
+    display: flex;
+    justify-content: space-between;
+    margin: 5% 0;
+}
+.calcbutton{
+backdrop-filter: blur(5.5px);
+-webkit-backdrop-filter: blur(5.5px);
+background-color: rgba(105, 182, 224, 0.637);
+border: 0.5px solid rgba(35,35,35,0);
+border-radius: 16px;
+box-shadow: 0  4px 30px rgba(35,35,35,0.2);
+color: black;
+flex-basis: 20%;
+font-family: inherit;
+font-size: 24px;
+height: 65px;
+}
+.calcbutton:hover{
+      backdrop-filter: blur(5.5px);
+-webkit-backdrop-filter: blur(5.5px);
+background-color: rgba(105, 182, 224, 0.637);
+border: 0.5px solid rgba(35,35,35,0);
+border-radius: 16px;
+box-shadow: 0  4px 30px rgba(35,35,35,0.2);
+background-color: rgba(47, 106, 138, 0.637);
+}
+.calcbutton:active{
+    background-color: rgba(63, 205, 174, 0.637);
+}
+.calcbutton:last-child{
+    backdrop-filter: blur(5.5px);
+-webkit-backdrop-filter: blur(5.5px);
+background-color: rgba(105, 182, 224, 0.637);
+border: 0.5px solid rgba(35,35,35,0);
+border-radius: 16px;
+box-shadow: 0  4px 30px rgba(35,35,35,0.2);
+background-color: rgba(239, 117, 46, 0.801);
+}
+.calcbutton:last-child:hover{
+      backdrop-filter: blur(5.5px);
+-webkit-backdrop-filter: blur(5.5px);
+background-color: rgba(105, 182, 224, 0.637);
+border: 0.5px solid rgba(35,35,35,0);
+border-radius: 16px;
+box-shadow: 0  4px 30px rgba(35,35,35,0.2);
+background-color: rgba(242, 89, 0, 0.801);
+}
+.calcbutton:last-child:active{
+    background-color: rgba(179, 51, 51, 0.637);
+}
+.calcbutton-double{
+backdrop-filter: blur(5.5px);
+-webkit-backdrop-filter: blur(5.5px);
+background-color: rgba(105, 182, 224, 0.637);
+border: 0.5px solid rgba(35,35,35,0);
+border-radius: 16px;
+box-shadow: 0  4px 30px rgba(35,35,35,0.2);
+color: black;
+flex-basis: 47%;
+font-family: inherit;
+font-size: 24px;
+height: 65px;
+
+}
+.calcbutton-double:hover{
+background-color: rgba(47, 106, 138, 0.637);
+}
+.calcbutton-double:active{
+ background-color: rgba(63, 205, 174, 0.637);
+}
+.calcbutton-triple{
+backdrop-filter: blur(5.5px);
+-webkit-backdrop-filter: blur(5.5px);
+background-color: rgba(105, 182, 224, 0.637);
+border: 0.5px solid rgba(35,35,35,0);
+border-radius: 16px;
+box-shadow: 0  4px 30px rgba(35,35,35,0.2);
+color: black;
+flex-basis: 73%;
+font-family: inherit;
+font-size: 24px;
+height: 65px;
+}
+.calcbutton-triple:hover{
+background-color: rgba(47, 106, 138, 0.637);
+}
+.calcbutton-triple:active{
+ background-color: rgba(63, 205, 174, 0.637);
+}
+    </style>
+</head>
+<body>
+    <div class="calcbody">
+<section class="display">
+0
+</section>
+<section >
+<div class="calcbuttons-row">
+    <button class="calcbutton-double">
+    C
+    </button>
+    <button class="calcbutton">
+        &larr;
+    </button>
+     <button class="calcbutton">
+        &divide;
+    </button>
+</div>
+<div class="calcbuttons-row">
+     <button class="calcbutton">
+       7
+    </button>
+     <button class="calcbutton">
+       8
+    </button>
+     <button class="calcbutton">
+       9
+    </button>
+     <button class="calcbutton">
+       &times;
+    </button>
+</div>
+<div class="calcbuttons-row">
+     <button class="calcbutton">
+       4
+    </button>
+     <button class="calcbutton">
+       5
+    </button>
+     <button class="calcbutton">
+       6
+    </button>
+     <button class="calcbutton">
+       -
+    </button>
+</div>
+<div class="calcbuttons-row">
+     <button class="calcbutton">
+       1
+    </button>
+     <button class="calcbutton">
+       2
+    </button>
+     <button class="calcbutton">
+       3
+    </button>
+     <button class="calcbutton">
+       &plus;
+    </button>
+    </div>
+    <div class="calcbuttons-row">
+     <button class="calcbutton-triple">
+       0
+    </button>
+     <button class="calcbutton">
+       &equals;
+    </button>
+
+</div>
+</section>
+    </div>
+    <script>
+        let displaytotal= 0 ; 
+        let buffer = "0";
+        let prevoperator ; 
+        let waitingfornumber = false ; 
+        const display = document.querySelector('.display');
+        function buttonClick(value){
+            if(isNaN(value)){
+                handleSymbol(value);
+            }
+            else {
+                handleNumber(value);
+            }
+        display.innerText =  buffer ; 
+        }
+        function handleSymbol(symbol){
+            switch(symbol){
+                case 'C':
+                    buffer='0';
+                    displaytotal=0;
+                    break;
+                case '=':
+                    if (prevoperator === null){
+                        return
+                    }
+                    flushOperation(parseInt(buffer));
+                    prevoperator=null;
+                    buffer= displaytotal;
+                    displaytotal = 0 ;
+                    break;
+                case '←':
+                    if (buffer.length===1){
+                        buffer='0';
+                    }
+                    else{
+                        buffer=buffer.substring(0,buffer.length-1);
+                    }
+                    break;
+                case '+':
+                case '-':
+                case '×':
+                case '÷':
+                    handleMath(symbol);
+                    break;
+            }
+        }
+    function handleMath(symbol){
+         if(buffer === '0'||buffer === ''){
+            return;
+         }
+         const intBuffer = parseInt(buffer);
+         if (displaytotal===0){
+            displaytotal= intBuffer ; 
+         }
+         else {
+            flushOperation(intBuffer);
+         }
+         prevoperator= symbol;
+         waitingfornumber = true;
+    }
+    function flushOperation(intBuffer){
+        if(prevoperator==='+'){
+displaytotal+= intBuffer;
+        }
+        else if (prevoperator==='-'){
+            displaytotal-= intBuffer;
+        }
+         else if (prevoperator==='×'){
+            displaytotal*= intBuffer;
+        }
+         else if (prevoperator==='÷'){
+            displaytotal/= intBuffer;
+        }
+        
+    }
+    function handleNumber(numberString){
+if (buffer==="0"||waitingfornumber){
+    buffer = numberString;
+    waitingfornumber = false ;
+}else{
+buffer+=numberString;
+}
+    }
+   function init() {
+  document.querySelectorAll('button').forEach(button => {
+    button.addEventListener('click', function(event) {
+      buttonClick(event.target.innerText);
+    });
+  });
+}
+    init();
+    </script>
+</body>
+</html>
